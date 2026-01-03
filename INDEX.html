@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naveen S - Resume</title>
+    <style>
+        /* General Page Style */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #0b3d91; /* Deep Blue */
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #4db8ff; /* Lighter blue accent */
+        }
+
+        header h2 {
+            margin: 5px 0 0;
+            font-weight: normal;
+            color: #a8d5ff; /* Soft light blue */
+        }
+
+        /* Sections */
+        section {
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 800px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        h3 {
+            border-left: 6px solid #28a745; /* Green bar */
+            padding-left: 10px;
+            color: #0b3d91;
+        }
+
+        /* Profile Image */
+        img {
+            border-radius: 50%;
+            display: block;
+            margin: 10px auto;
+            border: 3px solid #28a745; /* Green border */
+        }
+
+        /* Skills List */
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        /* Education Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #0b3d91;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f1f9ff; /* light blue striping */
+        }
+
+        /* Links */
+        a {
+            color: #0b3d91;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: #28a745;
+        }
+
+        /* Contact Form */
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input, textarea {
+            margin: 8px 0;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        input[type="submit"] {
+            background-color: #28a745; /* Green button */
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+            transition: background 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #218838; /* Darker green */
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #0b3d91;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Naveen S</h1>
+        <h2>Web Developer</h2>
+    </header>
+
+    <section>
+        <h3>About Me</h3>
+        <p>
+            I am a dedicated student specializing in Web Development at Sri Sairam Engineering College. 
+            I am passionate about creating responsive web designs and exploring the latest 
+            technologies in frontend and backend development.
+        </p>
+    </section>
+
+    <section>
+        <h3>Profile</h3>
+        <img src="https://via.placeholder.com/200" alt="Naveen's Profile Photo" width="200">
+    </section>
+
+    <section>
+        <h3>Web Development Skills</h3>
+        <ul>
+            <li>HTML5 & CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>Bootstrap Framework</li>
+            <li>Responsive Web Design</li>
+            <li>Basic SQL & Database Management</li>
+        </ul>
+    </section>
+
+    <section>
+        <h3>Educational Qualifications</h3>
+        <table>
+            <tr>
+                <th>Degree</th>
+                <th>Institution</th>
+                <th>Year</th>
+                <th>CGPA</th>
+            </tr>
+            <tr>
+                <td>M.Tech (CSE)</td>
+                <td>Sri Sairam Engineering College</td>
+                <td>2023-2028</td>
+                <td>7.5</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h3>Find Me Online</h3>
+        <p>
+            <a href="https://github.com/Naveen5312" target="_blank">GitHub</a> |
+            <a href="https://linkedin.com" target="_blank">LinkedIn</a> |
+            <a href="mailto:sec1r23cj1@sairamtap.edu.in">Email</a>
+        </p>
+    </section>
+
+    <section>
+        <h3>Contact Me</h3>
+        <form>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email Id:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <input type="submit" value="Send">
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Naveen S | All Rights reserved</p>
+    </footer>
+</body>
+</html>
